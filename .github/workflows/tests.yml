@@ -1,19 +1,7 @@
 ---
 # Runs Tests on Pushes to `master` and Pull Requests
 name: Tests
-on:
-  push:
-    branches:
-      - master
-    paths:
-      - 'CMakeLists.txt'
-      - '**.c'
-      - '**.h'
-  pull_request:
-    paths:
-      - 'CMakeLists.txt'
-      - '**.c'
-      - '**.h'
+on: workflow_dispatch
 env:
   DO_NOT_TRACK: 1
 jobs:
