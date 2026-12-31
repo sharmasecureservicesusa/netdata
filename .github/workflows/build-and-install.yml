@@ -1,10 +1,6 @@
 ---
 name: Builder
-on:
-  push:
-    branches:
-      - master
-  pull_request:
+on: workflow_dispatch
 env:
   DO_NOT_TRACK: 1
 jobs:
