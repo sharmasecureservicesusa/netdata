@@ -1,20 +1,7 @@
 ---
 # Handles building of binary packages for the agent.
 name: Packages
-on:
-  pull_request:
-    branches:
-      - master
-      - develop
-  workflow_dispatch:
-    inputs:
-      type:
-        name: Package build type
-        default: devel
-        required: true
-      version:
-        name: Package version
-        required: false
+on: workflow_dispatch
 env:
   DO_NOT_TRACK: 1
 jobs:
