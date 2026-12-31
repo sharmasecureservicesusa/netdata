@@ -2,15 +2,7 @@
 # Create a PR to update the react dashboard code.
 name: Dashboard Version PR
 
-on:
-  workflow_dispatch:
-    inputs:
-      dashboard_version:
-        # This must be specified, and must _exactly_ match the version
-        # tag for the release to be used for the update.
-        name: Dashboard Version
-        required: true
-
+on: workflow_dispatch
 env:
   DO_NOT_TRACK: 1
 
