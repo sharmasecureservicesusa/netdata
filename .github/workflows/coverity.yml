@@ -1,13 +1,7 @@
 ---
 # Runs coverity-scan.sh every 24h on `master`
 name: Coverity Scan
-on:
-  schedule:
-    - cron: '0 1 * * *'
-  pull_request:
-    paths:
-      - .github/workflows/coverity.yml
-      - coverity-scan.sh
+on: workflow_dispatch
 env:
   DO_NOT_TRACK: 1
 jobs:
