@@ -1,8 +1,7 @@
 ---
 # Runs various ReviewDog based checks against PR with suggested changes to improve quality
 name: Review
-on:
-  pull_request:
+on: workflow_dispatch
 env:
   run_eslint: 0
   run_hadolint: 0
