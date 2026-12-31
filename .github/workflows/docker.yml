@@ -1,16 +1,6 @@
 ---
 name: Docker
-on:
-  push:
-    branches:
-      - master
-  pull_request:
-  workflow_dispatch:
-    inputs:
-      version:
-        name: Version Tag
-        default: nightly
-        required: true
+on: workflow_dispatch
 env:
   DO_NOT_TRACK: 1
 jobs:
