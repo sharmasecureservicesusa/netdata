@@ -1,13 +1,6 @@
 ---
 name: Updater
-on:
-  push:
-    branches:
-      - master
-  pull_request:
-    branches:
-      - master
-
+on: workflow_dispatch
 env:
   DO_NOT_TRACK: 1
 
